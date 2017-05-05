@@ -56,7 +56,7 @@ RP-1 is an [interesting beast](http://braeunig.us/space/propel.htm), with an app
 
 This logic only works because we can think in terms of 6.02 x 10<sup>23</sup> molecules per mole; '488.25' oxygen molecules can't exist, but 488.25 moles of oxygen makes sense.
 
-Compared to hydrogen, RP-1 used in KSP jet engines would exhaust nitrogen, carbon dioxide and water vapour; all hydrocarbon reactions with oxygen produce carbon dioxide and water, but depending on the engine's efficiency and any impurities in the air, you never get a perfect reaction and often get less efficient exhaust products such as carbon monoxide. In KSP this is represented by an engine's IntakeAir to LqdFuel ratio.
+Compared to hydrogen, RP-1 used in KSP jet engines would exhaust nitrogen, carbon dioxide and water vapour instead of just nitrogen and water vapour.
 
 Once reduced down to KSP mass units, we get a baseline of 130 U IntakeAir to 1 U LqdFuel producing 215 megajoules of energy and a corresponding amount of thrust. Only the Goliath exceeds the 130:1 ratio. But this energy baseline means we only need 2.2 times the oxidizer and ExpVapour to get the same thrust, and specific impulse would be 45% of the original values instead of 16%.
 
