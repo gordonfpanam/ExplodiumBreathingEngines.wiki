@@ -26,5 +26,12 @@ Because we're dealing with Kopernicus planet packs where worlds could have varyi
 
 Rather than using the Eve-specific case of 3.75 U ExpVapour to 1 U Oxidizer, I reverted to the original baseline of 0.375 U ethane to 1 U oxygen. I then re-tuned the harvester efficiencies such that a harvester would only harvest maxAbundance percent of the ExpVapour that the original intake would gather IntakeAir. For instance, on Eve's 10% I adjusted each harvester's stationary rate to match 10% of the stationary IntakeAir rate.  The Atlas harvester was reduced to an efficiency of 1.8 instead of 18.0.
 
-This presents a new problem however. If we're only using 0.375:1 ExpVapour to Oxidizer, this means we only need trace amounts of ExpVapour in the air to satisfy these engines. Play testing with this ratio suggests even Titan's 1.4% methane could drive an oxidizer engine, just because we only need a little fuel to go with a lot of oxidizer. Going faster in the air just harvests more of the stuff.
+This presents a new problem however. If we're only using 0.375:1 ExpVapour to Oxidizer, this means we only need trace amounts of ExpVapour in the air to satisfy these engines. Our Atlas engine under this assumption has a much lower ratio of 0.655:1. Play testing with this ratio suggests even Titan's 1.4% methane could drive an oxidizer engine, just because we only need a little fuel to go with a lot of oxidizer. Going faster in the air just harvests more of the stuff.
 
+### The reality is...
+
+...even with only trace amounts of ambient hydrocarbon needed to fuel an oxidizer engine, we'd still need to deal with the environment these engines would operate in. On Eve, such an engine would have to draw and exhaust over five times the inert gas with that energy to get the thrust. Fortunately, there's a lot of usable ambient hydrocarbons to do it with. On Titan the story would be one of extreme cold, where the low heat value would have to overcome ambient temperatures close to -180 Celsius, and water vapour exhaust would quickly coat the engine in ice.
+
+The intake / harvester components will need further tuning to match the realities of trying to extract a hydrocarbon from the surrounding air, and maybe even leak it out as the air gets thinner. The engines are still more speed and altitude constrained than resource constrained, but this was the case with the stock jet engines as well, to prevent 'intake spam' abuse.
+
+These engines may still be cheat engines to a degree, but only if the resource is in the air.
