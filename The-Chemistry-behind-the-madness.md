@@ -1,5 +1,7 @@
 Disclaimer: I am not a chemist, or jet propulsion engineer, or anything else beyond IT. This is what I remember from high school chemistry. Corrections will gladly be accepted.
 
+The end result of this chemistry is that an explodium-breathing engine would use about 2.2 times the oxidizer as a normal KSP jet engine uses liquid fuel to get the same thrust. This lets us establish the specific impulse values for the engines, but it doesn't yet explain how much ambient air these engines would need.
+
 ### Hydrogen to oxygen
 
 This design originally assumed KSP's liquid fuel was liquid hydrogen, as this seemed like the only fuel that would work simultaneously in a jet engine, chemical rocket, and nuclear rocket.  Hydrogen has the highest known [high heat value and low heat value](https://en.wikipedia.org/wiki/Heat_of_combustion) of modern propellants. This is also the simplest to understand: Hydrogen reacts with oxygen to produce heat and water vapour as an exhaust product.
@@ -70,4 +72,8 @@ RP-1 is an interesting beast, with an approximate atomic mass of 175 and a chemi
 
 This logic only works because we can think in terms of 6.02 x 10^23 molecules per mole; '488.25' oxygen molecules can't exist, but 488.25 moles of oxygen makes sense.
 
-Once reduced down to KSP mass units, we get a baseline of 130 U IntakeAir to 1 U LqdFuel producing 215 megajoules of energy and a corresponding amount of thrust. Only the Goliath exceeds the 130:1 ratio. But this energy baseline means we only need 2.2 times the oxidizer and ExpVapour to get the same thrust, and specific impulse would be 45% of the original values instead of 16%. 
+Compared to hydrogen, RP-1 used in KSP jet engines would exhaust nitrogen, carbon dioxide and water vapour; all hydrocarbon reactions with oxygen produce carbon dioxide and water, but depending on the engine's efficiency and any impurities in the air, you never get a perfect reaction and often get less efficient exhaust products such as carbon monoxide. In KSP this is represented by an engine's IntakeAir to LqdFuel ratio.
+
+Once reduced down to KSP mass units, we get a baseline of 130 U IntakeAir to 1 U LqdFuel producing 215 megajoules of energy and a corresponding amount of thrust. Only the Goliath exceeds the 130:1 ratio. But this energy baseline means we only need 2.2 times the oxidizer and ExpVapour to get the same thrust, and specific impulse would be 45% of the original values instead of 16%.
+
+This is where we get our specific impulse numbers, and thus our oxidizer usage rates, for these engines. The next step is determining how much ambient explodium vapour an engine needs to burn those 2.2 units of oxidizer.
