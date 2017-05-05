@@ -6,7 +6,7 @@ The end result of this tuning determined the amount of ExpVapour each engine wou
 
 The chemistry originally assumed that ExpVapour was 10% of the ambient air, as suggested in the KSP Wiki entry for Eve. Since the introduction of planetary resource configurations, this has changed, but let's start with the basic assumption of 10% usable hydrocarbon per unit of 'IntakeExp' or whatever.
 
-With the 13:1 oxygen to RP-1 usage, or 130:1 IntakeAir to LqdFuel usage, a little fuel goes a long way with the surrounding ambient air. When making an engine with the fuel in the ambient air, you'll need a lot of oxidizer; we determined 0.375 U ethane to 1 U oxygen would produce about 45% of the energy, or using the original 10% suggestion, 3.75 U ExpVapour to 1 U Oxidizer.
+With the 27:1 oxygen to RP-1 usage, or 130:1 IntakeAir to LqdFuel usage, a little fuel goes a long way with the surrounding ambient air. When making an engine with the fuel in the ambient air, you'll need a lot of oxidizer; we determined 0.375 U ethane to 1 U oxygen would produce about 45% of the energy, or using the original 10% suggestion, 3.75 U ExpVapour to 1 U Oxidizer.
 
 Using this baseline of 3.75:1, I looked at the ratios for the existing engines and compared them against the 130:1 ratio determined for RP-1. Take the Goliath, for instance; its 227:1 ratio is 1.75 times more efficient than the baseline.
 
