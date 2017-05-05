@@ -32,7 +32,9 @@ This establishes a baseline of one unit LqdFuel to 38 units IntakeAir to produce
 
 ### Ethane to oxygen
 
-600 megajoules per unit is a very high energy value to hit. No hydrocarbon can match it, especially the hypothetical ethane (C2H6) that may exist in Eve's atmosphere. In this example I made the assumption that "ExpVapour" is only 10% ethane similar to how IntakeAir would only be 21% oxygen.
+All hydrocarbons will react with oxygen to produce carbon dioxide and water. How much carbon dioxide and how much water depends on how long the hydrocarbon chain is. There is a variance between different chains, but they all produce very similar energy values for high heat and low heat.
+
+600 megajoules per unit is a very high energy value to hit. No hydrocarbon can match it, especially the hypothetical ethane (C2H6) that may exist in Eve's atmosphere. In this example I made the assumption that "ExpVapour" is only 10% ethane similar to how IntakeAir would only be 21% oxygen. The rest is carbon dioxide that the engine would 'pull' through, like how real jet engines draw and exhaust nitrogen in the ambient air.
 
 `Clean burn needs 2 x C2H6 + 5 x O2 -> 4 x CO2 + 6 x H2O`
 
