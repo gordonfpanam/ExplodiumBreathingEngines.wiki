@@ -4,7 +4,7 @@ This design originally assumed KSP's liquid fuel was liquid hydrogen, as this se
 
 I made the assumption that 'intake air' is similar to Earth's air, which is 78% nitrogen and 21% oxygen. A 100% efficient engine would burn all of the oxygen, exhausting nitrogen and water vapour. Other assumptions include 5 kilograms is one unit of fuel or oxidizer, or air.
 
-`Clean burn needs 2 x H2 + 1 x O2 -> 2 x H2O'
+`Clean burn needs 2 x H2 + 1 x O2 -> 2 x H2O`
 
 `H2 atomic mass = 2, O2 atomic mass = 32`
 
