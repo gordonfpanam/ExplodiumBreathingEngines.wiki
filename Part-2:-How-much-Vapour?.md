@@ -1,6 +1,6 @@
-Disclaimer: I am not a chemist, or jet propulsion engineer, or anything else outside of IT. With the high school chemistry, I used values present in the original jet engine configuration values to come up with these numbers.
+Disclaimer: I am not a chemist, or jet propulsion engineer, or anything else outside of IT. This is what I remember from high school chemistry, and corrections will be gladly accepted.
 
-The end result of this tuning determined the amount of ExpVapour each engine would need to sustain combustion with an aircraft's oxidizer store. There are two approaches to this, but only one approach lets us take the abundance of this vapour, as defined in the ExplodiumVapour.cfg file here, and give it direct impact on engine performance.
+I used values present in the original jet engine configuration values to come up with these numbers. The end result of this tuning determined the amount of ExpVapour each engine would need to sustain combustion with an aircraft's oxidizer store. There are two approaches to this, but only one approach lets us take the abundance of this vapour, as defined in the ExplodiumVapour.cfg file here, and give it direct impact on engine performance.
 
 ### Special case of Eve's atmosphere
 
