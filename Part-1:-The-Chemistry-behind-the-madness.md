@@ -6,7 +6,7 @@ The end result of this chemistry is that an explodium-breathing engine would use
 
 This design originally assumed KSP's liquid fuel was liquid hydrogen, as this seemed like the only fuel that would work simultaneously in a jet engine, chemical rocket, and nuclear rocket.  Hydrogen has the highest known [high heat value and low heat value](https://en.wikipedia.org/wiki/Heat_of_combustion) of modern propellants. This is also the simplest to understand: Hydrogen reacts with oxygen to produce heat and water vapour as an exhaust product.
 
-I made the assumption that 'intake air' is similar to Earth's air, which is 78% nitrogen and 21% oxygen. A 100% efficient engine would burn all of the oxygen, exhausting nitrogen and water vapour. Other assumptions include 5 kilograms is one unit of fuel or oxidizer, or air.
+I made the assumption that 'intake air' is similar to Earth's air, which is 78% nitrogen and 21% oxygen. A 100% efficient engine would burn all of the oxygen, exhausting nitrogen and water vapour. Other assumptions include 5 kilograms is one unit of fuel or oxidizer, or air. Hydrogen has a high heat value of 141 megajoules per kilogram, but on Kerbin it would have to heat the resulting water vapour, so I use the low heat value of 119.96 MJ/kg.
 
 Some technobabble terms: a 'mol' or [mole](https://en.wikipedia.org/wiki/Mole_(unit)), is 6.02 x 10<sup>23</sup> molecules. One mole of something with an atomic mass of one will have a mass of one gram. A '[Joule](https://en.wikipedia.org/wiki/Joule)' is a unit of work or energy, and may be used for heat, potential energy, kinetic energy, and so on. 'High heat value' and 'low heat value' is the amount of energy produced from a chemical reaction and is expressed in megajoules per kilogram of fuel. The value for 'low' heat accounts for energy lost to vapourization of water produced in the reaction.
 
@@ -28,7 +28,7 @@ This establishes a baseline of one unit LqdFuel to 38 units IntakeAir to produce
 
 All hydrocarbons will react with oxygen to produce carbon dioxide and water. How much carbon dioxide and how much water depends on how long the hydrocarbon chain is. There is a variance between different chains, but they all produce very similar energy values for high heat and low heat.
 
-600 megajoules per unit is a very high energy value to hit. No hydrocarbon can match it, especially the hypothetical ethane (C<sub>2</sub>H<sub>6</sub>) that may exist in Eve's atmosphere. In this example I made the assumption that "ExpVapour" is only 10% ethane similar to how IntakeAir would only be 21% oxygen. The rest is carbon dioxide that the engine would 'pull' through, like how real jet engines draw and exhaust nitrogen in the ambient air.
+600 megajoules per unit is a very high energy value to hit. No hydrocarbon can match it, especially the hypothetical ethane (C<sub>2</sub>H<sub>6</sub>) that may exist in Eve's atmosphere. In this example I made the assumption that "ExpVapour" is only 10% ethane similar to how IntakeAir would only be 21% oxygen. The rest is carbon dioxide that the engine would 'pull' through, like how real jet engines draw and exhaust nitrogen in the ambient air. Ethane has a high heat value of 51.90 MJ/kg and in Eve's +86 to +160 Celsius air this would already be vapour, so I use that here.
 
 > Clean burn needs 2 x C<sub>2</sub>H<sub>6</sub> + 5 x O<sub>2</sub> -> 4 x CO<sub>2</sub> + 6 x H<sub>2</sub>O<br>
 > C<sub>2</sub>H<sub>6</sub> atomic mass = 30, O<sub>2</sub> atomic mass = 32<br>
@@ -44,7 +44,7 @@ This ratio is 3.75 units ExpVapour to 1 U Oxidizer, but only produces 1/6th of t
 
 Instead I asked about to see if hydrogen really was our in-game Liquid Fuel. Most postings and KSP lore suggest the fuel is a variant of [RP-1](https://en.wikipedia.org/wiki/RP-1), a mixture of hydrocarbons including kerosene.  I'm not sure how one would use RP-1 in a nuclear engine, but this made sense for the chemical rockets and jet engines KSP uses.
 
-RP-1 is an [interesting beast](http://braeunig.us/space/propel.htm), with an approximate atomic mass of 175 and a chemical formula that's a ratio of one carbon atom per 1.953 hydrogen atoms. For the purpose of calculating a heat value per mass, we can invent a fictional hydrocarbon of C<sub>1000</sub>H<sub>1953</sub> and do our chemistry similar to the ethane chemistry above.
+RP-1 is an [interesting beast](http://braeunig.us/space/propel.htm), with an approximate atomic mass of 175 and a chemical formula that's a ratio of one carbon atom per 1.953 hydrogen atoms. For the purpose of calculating a heat value per mass, we can invent a fictional hydrocarbon of C<sub>1000</sub>H<sub>1953</sub> and do our chemistry similar to the ethane chemistry above. I couldn't find the high or low heat value for RP-1, but if it's mostly kerosene we can use 43 MJ/kg.
 
 > C<sub>n</sub>H<sub>1.953n</sub> atomic mass = 175, O<sub>2</sub> atomic mass = 32<br>
 > 1 x C<sub>1000</sub>H<sub>1953</sub> + 1000 x O<sub>2</sub> + 488.25 x O<sub>2</sub> -> 1000 x CO<sub>2</sub> + 488.25 H<sub>2</sub>O<br>
@@ -55,8 +55,6 @@ RP-1 is an [interesting beast](http://braeunig.us/space/propel.htm), with an app
 > 1 U C<sub>1000</sub>H<sub>1953</sub> + 130 U IntakeAir -> 25.14 U CO<sub>2</sub> + 5.02 U H<sub>2</sub>O + 102.36U N<sub>2</sub> + 215.0 MJ energy (Assuming 1U = 5 kg) <br>
 
 This logic only works because we can think in terms of 6.02 x 10<sup>23</sup> molecules per mole; '488.25' oxygen molecules can't exist, but 488.25 moles of oxygen makes sense.
-
-Compared to hydrogen, RP-1 used in KSP jet engines would exhaust nitrogen, carbon dioxide and water vapour instead of just nitrogen and water vapour.
 
 Once reduced down to KSP mass units, we get a baseline of 130 U IntakeAir to 1 U LqdFuel producing 215 megajoules of energy and a corresponding amount of thrust. Only the Goliath exceeds the 130:1 ratio. But this energy baseline means we only need 2.2 times the oxidizer and ExpVapour to get the same thrust, and specific impulse would be 45% of the original values instead of 16%.
 
