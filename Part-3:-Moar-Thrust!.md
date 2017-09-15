@@ -20,4 +20,8 @@ So I've referred to "one atmosphere" here as in atmospheric density, as this is 
 
 ### Moar Thrust means Moar Fuel, er, Oxidizer :(
 
-While specific impulse doesn't change, the amount of air does mean more combustible material in the air 
+While specific impulse doesn't change, the amount of air does mean more combustible material in the air, and if you're not careful with the throttle you'll burn a lot more fuel (on Tellumo) or oxidizer (on Eve).
+
+The Zephyrus engine, having the greatest performance boost, also risks overheating more as a consequence of burning more Explodium and Oxidizer. The Atlas similarly suffers from overheating.
+
+I could have adjusted the heat tolerances of these engines, but in Eve's denser air you also gain more lift at first.  I'd watch that throttle carefully, until you get to about 20 km up, where the density is a closer match for Kerbin.
